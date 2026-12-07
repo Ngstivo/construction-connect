@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Warm off-white background, Deep Navy primary, Warm Construction Orange accent */
+    --background: 36 33% 97%;
+    --foreground: 213 18% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 213 18% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 213 18% 15%;
+
+    --primary: 215 64% 16%;
+    --primary-foreground: 36 33% 98%;
+
+    --secondary: 23 70% 50%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 35 20% 93%;
+    --muted-foreground: 213 12% 40%;
+
+    --accent: 23 70% 95%;
+    --accent-foreground: 23 70% 35%;
+
+    --destructive: 0 70% 48%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 34 18% 87%;
+    --input: 34 18% 84%;
+    --ring: 215 64% 16%;
+
+    --radius: 0.625rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased selection:bg-terracotta/20 selection:text-navy;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display tracking-tight text-navy;
+  }
+}
+
+@layer utilities {
+  .container-page {
+    @apply mx-auto w-full max-w-[1320px] px-4 sm:px-6 lg:px-8;
+  }
+}
